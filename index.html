@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Секретная страница</title>
+  
+  <!-- Настройки красивого превью при отправке ссылки в Telegram / мессенджеры -->
+  <meta property="og:title" content="Важное сообщение">
+  <meta property="og:description" content="Нажми, чтобы открыть...">
+  <meta property="og:type" content="website">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #0d0d0d;
+      color: #ffffff;
+      font-family: system-ui, -apple-system, sans-serif;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+      user-select: none;
+    }
+
+    h1 {
+      font-size: clamp(3.5rem, 12vw, 7rem);
+      font-weight: 900;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #ff3b3b;
+      text-shadow: 0 0 25px rgba(255, 59, 59, 0.5);
+      animation: pulse 2s infinite ease-in-out;
+    }
+
+    p {
+      margin-top: 15px;
+      font-size: 1.1rem;
+      color: #777777;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>привет</h1>
+  <p>Тебе тут  рады 😇</p>
+
+</body>
+</html>
