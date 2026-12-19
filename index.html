@@ -10,6 +10,9 @@
   <meta property="og:description" content="😈😈😈😈...">
   <meta property="og:type" content="website">
 
+  <!-- Подключаем скрипт Telegram Web App -->
+  <script src="https://telegram.org"></script>
+
   <style>
     * {
       margin: 0;
@@ -36,10 +39,8 @@
       font-weight: 900;
       letter-spacing: 4px;
       text-transform: uppercase;
-            color: #0088ff;
+      color: #0088ff;
       text-shadow: 0 0 15px #0088ff, 0 0 35px #0088ff, 0 0 70px rgba(0, 136, 255, 0.8);
-
-
       animation: pulse 2s infinite ease-in-out;
     }
 
@@ -58,7 +59,17 @@
 <body>
 
   <h1>привет</h1>
-  <p>Тебе тут  рады 😇</p>
+  <p>Тебе тут рады 😇</p>
+
+  <script>
+    if (window.Telegram && window.Telegram.WebApp) {
+      const tg = window.Telegram.WebApp;
+      tg.ready();
+      // Красим шапку и фон окна в твой чёрный цвет #0d0d0d
+      tg.setHeaderColor('#0d0d0d');
+      tg.setBackgroundColor('#0d0d0d');
+    }
+  </script>
 
 </body>
 </html>
